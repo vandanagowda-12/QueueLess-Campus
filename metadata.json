@@ -1,0 +1,6 @@
+{
+  "name": "QueueLess Campus",
+  "description": "Intelligent real-time campus queue monitoring, waiting-time prediction, virtual tokens, and smart recommendations.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
